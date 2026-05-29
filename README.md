@@ -15,3 +15,5 @@ Los problemas están divididos en las siguientes categorías:
 
 - **Probabilidad** (189 problemas): Además de problemas típicos de un primer curso de probabilidad, incluye problemas de martingalas y procesos de Poisson. Se encuentran en el archivo `dataset/proba_problems.md`
 
+> [!WARNING]  
+> El conjunto de datos fue generado con ayuda de Inteligencia Artificial, por lo que puede contener errores. El dueño del repositorio no se hace responsable de la calidad de los datos ni los posibles errores que contenga.
