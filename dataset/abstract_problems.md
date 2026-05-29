@@ -15,7 +15,7 @@ Expresa $(a * b)^{-1}$ en términos de $a^{-1}$ y $b^{-1}$.
 ---
 4.
 
-Usando el resultado del Problema 15, demuestra que un grupo $G$ en el cual $a = a^{-1}$  
+Demuestra que un grupo $G$ en el cual $a = a^{-1}$  
 para todo $a \in G$ debe ser abeliano.  
 
 ---
