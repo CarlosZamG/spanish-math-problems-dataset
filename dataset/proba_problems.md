@@ -30,12 +30,7 @@ Seis tazas y platillos vienen en pares: hay dos tazas y platillos rojos, dos bla
 Sean $A_1, A_2, \ldots, A_n$ eventos donde $n \ge 2$, y prueba que
 
 $$
-\mathbb{P}\left( \bigcup_{i=1}^n A_i \right)
-= \sum_i \mathbb{P}(A_i)
-- \sum_{i<j} \mathbb{P}(A_i \cap A_j)
-+ \sum_{i<j<k} \mathbb{P}(A_i \cap A_j \cap A_k)
-- \cdots
-+ (-1)^{\,n+1}\mathbb{P}(A_1 \cap A_2 \cap \cdots \cap A_n).
+\mathbb{P}\left( \bigcup_{i=1}^n A_i \right) = \sum_i \mathbb{P}(A_i) - \sum_{i<j} \mathbb{P}(A_i \cap A_j) + \sum_{i<j<k} \mathbb{P}(A_i \cap A_j \cap A_k) - \cdots + (-1)^{\,n+1}\mathbb{P}(A_1 \cap A_2 \cap \cdots \cap A_n).
 $$
 
 ---
