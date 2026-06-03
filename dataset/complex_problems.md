@@ -1,22 +1,23 @@
 1.
 
-Demuestra que la ecuación $|z|^2 - 2 \, \text{Re}(\overline{a}z) + |a|^2 = \rho^2$ representa un círculo centrado en $a$ con radio $\rho$.
+Demuestra que la ecuación $|z|^2 - 2 \text{Re}(\overline{a}z) + |a|^2 = \rho^2$ representa un círculo centrado en $a$ con radio $\rho$.
 
 ---
 2.
 
-Demuestra que $|z| \leq |\,\text{Re}\, z| + |\,\text{Im}\, z|,$ y dibuja el conjunto de puntos para los cuales se cumple la igualdad.
+Demuestra que $|z| \leq |\text{Re} z| + |\text{Im} z|,$ y dibuja el conjunto de puntos para los cuales se cumple la igualdad.
 
 ---
 3.
 
-Demuestra que $|\,\text{Re}\, z| \leq |z| \quad \text{y} \quad |\,\text{Im}\, z| \leq |z|.$ Demuestra que
+Demuestra que $|\text{Re} z| \leq |z| \quad \text{y} \quad |\text{Im} z| \leq |z|.$ Demuestra que
 
 $$
 |z+w|^2 = |z|^2 + |w|^2 + 2 \,\text{Re}(z\overline{w}).
 $$
 
 Usa esto para probar la desigualdad triangular 
+
 $$
 |z+w| \leq |z| + |w|.
 $$
@@ -38,11 +39,13 @@ si $|z| = 1$ y $1 - \overline{a}z \neq 0$.
 Para $n \geq 1$, demuestra que  
 
 (a)
+
 $$
 1 + z + z^2 + \cdots + z^n = \frac{1 - z^{\,n+1}}{1 - z}, \quad z \neq 1,
 $$  
 
 (b)  
+
 $$
 1 + \cos \theta + \cos 2\theta + \cdots + \cos n\theta 
 = \tfrac{1}{2} + \frac{\sin\!\big((n+\tfrac{1}{2})\theta\big)}{2 \sin(\tfrac{\theta}{2})}.
@@ -54,7 +57,7 @@ $$
 Fije $R > 1$ y $n \ge 1$, $m \ge 0$. Demuestre que
 $$\left|\frac{z^m}{z^n + 1}\right| \le \frac{R^m}{R^n - 1}, \quad \text{para } |z|=R.$$
 
-Esboce el conjunto donde se cumple la igualdad. Sugerencia. Véase (1.1).
+Esboce el conjunto donde se cumple la igualdad.
 
 ---
 7.
@@ -206,12 +209,19 @@ Sea $n \ge 1$. Demuestre que las raíces $n$-ésimas de la unidad $\omega_0, \ld
 
 (c) $\omega_0 \cdots \omega_{n-1} = (-1)^{n-1}$
 
-(d) $$\sum_{j=0}^{n-1} \omega_j^k = \begin{cases} 0, & 1 \le k \le n-1 \\ n, & k=n \end{cases}$$
+(d) 
+
+$$
+\sum_{j=0}^{n-1} \omega_j^k = \begin{cases} 
+                                0, & 1 \le k \le n-1 \\ 
+                                n, & k=n 
+                                \end{cases}
+$$
 
 ---
 23.
 
-(a) Da una breve descripción de la función $z \mapsto w = z^3$, considerada como una aplicación del plano-$z$ al plano-$w$.  
+(a) Da una breve descripción de la función $z \mapsto w = z^3$, considerada como una aplicación del plano- $z$ al plano- $w$.  
 (Describe lo que le ocurre a $w$ cuando $z$ recorre un rayo que emana del origen, y cuando $z$ recorre un círculo centrado en el origen).  
 
 (b) Haz cortes de rama y define explícitamente tres ramas de la aplicación inversa.  
@@ -439,10 +449,10 @@ donde ambos lados de la identidad deben interpretarse como subconjuntos del plan
 ---
 51.
 
-Muestra que la franja vertical $|\operatorname{Re}(w)| < \pi/2$ es llevada por la función $z(w) = \sin w$ de manera biyectiva sobre el plano complejo $z$ con dos cortes $(-\infty, -1]$ y $[+1, +\infty)$ en el eje real. Muestra que la función inversa es la rama de  
+Muestra que la franja vertical $|\text{Re}(w)| < \pi/2$ es llevada por la función $z(w) = \sin w$ de manera biyectiva sobre el plano complejo $z$ con dos cortes $(-\infty, -1]$ y $[+1, +\infty)$ en el eje real. Muestra que la función inversa es la rama de  
 
 $$
-\sin^{-1} z = -i \, \operatorname{Log} \left( iz + \sqrt{1 - z^2} \right)
+\sin^{-1} z = -i \, \text{Log} \left( iz + \sqrt{1 - z^2} \right)
 $$  
 
 obtenida tomando el valor principal de la raíz cuadrada.  
@@ -480,7 +490,7 @@ $$
 (c) el exterior del disco unitario cerrado en el plano, $\{\,|z| > 1\,\}$,  
 (d) el plano con el intervalo unitario abierto removido, $\mathbb{C}\setminus(0,1)$,  
 (e) el plano con el intervalo unitario cerrado removido, $\mathbb{C}\setminus[0,1]$,  
-(f) el semidisco $\{\,|z| < 1, \ \operatorname{Im}(z) \geq 0\,\}$,  
+(f) el semidisco $\{\,|z| < 1, \ \text{Im}(z) \geq 0\,\}$,  
 (g) el plano complejo $\mathbb{C}$.
 
 ---
@@ -561,7 +571,7 @@ $$
 ---
 63.
 
-Muestra, a partir de la definición, que las funciones $x = \operatorname{Re} z$ y $y = \operatorname{Im} z$ no son diferenciables en el sentido complejo en ningún punto.
+Muestra, a partir de la definición, que las funciones $x = \text{Re} z$ y $y = \text{Im} z$ no son diferenciables en el sentido complejo en ningún punto.
 
 ---
 64.
@@ -734,10 +744,13 @@ para $f(z)=z^2$ y $D$ el disco abierto unidad $\{\,|z|<1\,\}$. Interpreta tu res
 83.
 
 Para funciones suaves $g$ y $h$ definidas en un dominio acotado $U$, definimos la forma de Dirichlet $D_U(g,h)$ por
+
 $$
 D_U(g,h)=\iint_U\!\left[\frac{\partial g}{\partial x}\overline{\frac{\partial h}{\partial x}}+\frac{\partial g}{\partial y}\overline{\frac{\partial h}{\partial y}}\right]dx\,dy.
 $$
+
 Muestra que si $z=f(\zeta)$ es una función analítica inyectiva que lleva un dominio acotado $V$ sobre $U$, entonces
+
 $$
 D_U(g,h)=D_V(g\circ f,\;h\circ f).
 $$
@@ -767,14 +780,18 @@ Demuestra que si $v$ es una conjugada armónica de $u$, entonces $-u$ es una con
 Define $u(z)=\Im(1/z^2)$ para $z \neq 0$, y pon $u(0)=0$.  
    (a) Demuestra que todas las derivadas parciales de $u$ respecto a $x$ existen en todos los puntos del plano $\mathbb{C}$, así como todas las derivadas parciales de $u$ respecto a $y$.  
    (b) Demuestra que
+  
    $$
    \frac{\partial^2 u}{\partial x^2}+\frac{\partial^2 u}{\partial y^2}=0.
    $$  
+   
    (c) Demuestra que $u$ no es armónica en $\mathbb{C}$.  
    (d) Demuestra que
+   
    $$
    \frac{\partial^2 u}{\partial x \,\partial y}
    $$
+   
    no existe en $(0,0)$.
 
 ---
@@ -786,6 +803,7 @@ Demuestra que si $h(z)$ es una función armónica compleja (solución de la ecua
 88.
 
 Demuestra que la ecuación de Laplace en coordenadas polares es
+  
    $$
    \frac{\partial^2 u}{\partial r^2} + \frac{1}{r}\frac{\partial u}{\partial r} + \frac{1}{r^2}\frac{\partial^2 u}{\partial \theta^2}=0.
    $$
@@ -804,9 +822,11 @@ Muestra que $\log|z|$ no tiene una función conjugada armónica en el plano punt
 91.
 
 Muestra, usando la ecuación de Laplace en coordenadas polares, que la función
+
 $$
 u\bigl(re^{i\theta}\bigr)=\theta\log r
 $$
+
 es armónica. Usa la forma polar de las ecuaciones de Cauchy–Riemann para hallar una conjugada armónica $v$ de $u$. ¿Cuál es la función analítica $u+iv$?
 
 
@@ -904,13 +924,17 @@ Demuestra que la transformación lineal fraccionaria $f(z)=(az+b)/(cz+d)$ es la 
 107.
 
 Demuestra que cualquier transformación lineal fraccionaria puede representarse en la forma
+
 $$
 f(z)=\frac{az+b}{cz+d},
 $$
+
 donde
+
 $$
 ad-bc=1.
 $$
+
 ¿Es única esta representación?
 
 ---
@@ -927,9 +951,11 @@ Supón que la transformación lineal fraccionaria $(az+b)/(cz+d)$ lleva $\mathbb
 110.
 
 Dos aplicaciones $f$ y $g$ son conjugadas si existe $h$ tal que  
+
 $$
 g = h \circ f \circ h^{-1}.
 $$  
+
 Aquí se asume que la aplicación de conjugación $h$ es biyectiva, con dominio y rango apropiados. Podemos pensar en $f$ y $g$ como “la misma” aplicación, después del cambio de variable $w = h(z)$. Un punto $z_0$ es un punto fijo de $f$ si $f(z_0)=z_0$. Muestra lo siguiente:  
 
 (a) Si $f$ es conjugada con $g$, entonces $g$ es conjugada con $f$.  
@@ -948,36 +974,48 @@ Clasifica las clases de conjugación de las transformaciones lineales fraccionar
 (a) Una transformación lineal fraccionaria que no es la identidad tiene exactamente $1$ o $2$ puntos fijos, es decir, puntos que satisfacen $f(z_0)=z_0$.  
 
 (b) Si una transformación lineal fraccionaria $f(z)$ tiene dos puntos fijos, entonces es conjugada con la dilatación  
+
 $$
 z \mapsto \alpha z
 $$  
+
 con $\alpha \neq 0$, $\alpha \neq 1$; es decir, existe una transformación lineal fraccionaria $h(z)$ tal que  
+
 $$
 h(f(z)) = \alpha h(z).
 $$  
+
 ¿Es única? Pista: considera una transformación lineal fraccionaria que lleva los puntos fijos a $0$ y $\infty$.  
 
 (c) Si una transformación lineal fraccionaria $f(z)$ tiene exactamente un punto fijo, entonces es conjugada con la traslación  
+
 $$
 z \mapsto z+1.
 $$  
+
 En otras palabras, existe una transformación lineal fraccionaria $h(z)$ tal que  
+
 $$
 h(f(h^{-1}(\zeta))) = \zeta + 1,
 $$  
+
 o equivalentemente, tal que  
+
 $$
 h(f(z)) = h(z) + 1.
 $$  
+
 Pista: considera una transformación lineal fraccionaria que lleva el punto fijo a $\infty$.  
 
 ---
 112.
 
 Evalúa  
+
 $$
-\int_\gamma y^2 \, dx + x^2 \, dy
+\int_\gamma y^2 dx + x^2 dy
 $$  
+
 a lo largo de los siguientes caminos $\gamma$ de $(0,0)$ a $(2,4)$:  
 (a) el arco de la parábola $y = x^2$;  
 (b) el intervalo horizontal de $(0,0)$ a $(2,0)$, seguido por el intervalo vertical de $(2,0)$ a $(2,4)$;  
@@ -987,40 +1025,50 @@ a lo largo de los siguientes caminos $\gamma$ de $(0,0)$ a $(2,4)$:
 113.
 
 Evalúa  
+
 $$
-\int_\gamma xy \, dx
+\int_\gamma xy dx
 $$  
+
 tanto directamente como usando el teorema de Green, donde $\gamma$ es la frontera del cuadrado con vértices en $(0,0)$, $(1,0)$, $(1,1)$ y $(0,1)$.  
 
 ---
 114.
 
 Evalúa  
+
 $$
-\int_\gamma x^2 \, dy
+\int_\gamma x^2  dy
 $$  
+
 tanto directamente como usando el teorema de Green, donde $D$ es el cuarto de disco en el primer cuadrante limitado por el círculo unitario y los dos ejes coordenados.  
 
 ---
 115.
 
 Evalúa  
+
 $$
-\int_\gamma y \, dx
+\int_\gamma y  dx
 $$  
+
 tanto directamente como usando el teorema de Green, donde $\gamma$ es el semicírculo en el semiplano superior desde $R$ hasta $-R$.  
 
 ---
 116.
 
 Muestra que  
+
 $$
-\iint_D x \, dy \, dx
+\iint_D x  dy dx
 $$  
+
 es el área de $D$, mientras que  
+
 $$
-\iint_D y \, dx \, dy
+\iint_D y dx  dy
 $$  
+
 es el área de $D$ con signo negativo.  
 
 ---
@@ -1029,7 +1077,7 @@ es el área de $D$ con signo negativo.
 Muestra que si $P$ y $Q$ son funciones complejas continuas en una curva $\gamma$, entonces  
 
 $$
-F(w) = \int_\gamma \frac{P(z)\,dz}{z-w} + \int_\gamma \frac{Q(z)\,dy}{z-w}, 
+F(w) = \int_\gamma \frac{P(z)dz}{z-w} + \int_\gamma \frac{Q(z)dy}{z-w}, 
 \quad (z = x+iy)
 $$  
 
@@ -1045,32 +1093,38 @@ Muestra que la fórmula en el teorema de Green es invariante bajo cambios de coo
 Pista. Primero nota la fórmula de cambio de variable para integrales de línea y de área, dadas por  
 
 $$
-\int_{\partial V} P \, d\xi \;=\; \int_{\partial U} \big(P \circ F\big)\left(\frac{\partial \xi}{\partial x} dx + \frac{\partial \xi}{\partial y} dy\right),
+\int_{\partial V} P  d\xi \;=\; \int_{\partial U} \big(P \circ F\big)\left(\frac{\partial \xi}{\partial x} dx + \frac{\partial \xi}{\partial y} dy\right),
 $$  
 
 $$
-\iint_V R \, d\xi d\eta \;=\; \iint_U (R \circ F)\, \det J_F \, dx \, dy,
+\iint_V R  d\xi d\eta \;=\; \iint_U (R \circ F) \det J_F  dx  dy,
 $$  
 
 donde $F(x,y) = \big(\xi(x,y), \eta(x,y)\big)$, y $J_F$ es la matriz jacobiana de $F$.  
 
 Usa estas fórmulas, con  
+
 $$
 R = -\frac{\partial P}{\partial \eta}.
 $$  
+
 El sumando  
+
 $$
-\int Q \, d\eta
+\int Q d\eta
 $$  
+
 se trata de manera similar.  
 
 ---
 119.
 
 Demuestra el teorema de Green para el rectángulo definido por  
+
 $$
 x_0 < x < x_1, \quad y_0 < y < y_1
 $$  
+
 (a) directamente, y  
 (b) usando el resultado para triángulos.  
 
@@ -1078,20 +1132,22 @@ $$
 ---
 120.
 
-Determina si cada una de las siguientes integrales de línea es independiente de la trayectoria. Si lo es, encuentra una función $h$ tal que $dh = P\,dx + Q\,dy$.  
+Determina si cada una de las siguientes integrales de línea es independiente de la trayectoria. Si lo es, encuentra una función $h$ tal que $dh = P dx + Q dy$.  
 Si no lo es, encuentra una curva cerrada $\gamma$ alrededor de la cual la integral no es cero.  
-(a) $z\,dx + y\,dy$,  
-(b) $x^2\,dz + y^3\,dy$,  
-(c) $y\,dx + x\,dy$,  
-(d) $ydx - x\,dy$.  
+(a) $z dx + y dy$,  
+(b) $x^2 dz + y^3 dy$,  
+(c) $y dx + x dy$,  
+(d) $ydx - x dy$.  
 
 ---
 121.
 
 Muestra que la diferencial  
+
 $$
-\frac{-y\,dx + x\,dy}{x^2 + y^2}, \quad (x,y)\neq (0,0),
+\frac{-y dx + x dy}{x^2 + y^2}, \quad (x,y)\neq (0,0),
 $$  
+
 es cerrada. Muestra que no es independiente de la trayectoria en ningún anillo centrado en $0$.  
 
 ---
@@ -1099,9 +1155,11 @@ es cerrada. Muestra que no es independiente de la trayectoria en ningún anillo 
 
 Supón que $P$ y $Q$ son funciones suaves en el anillo $\{a < |z| < b\}$ que satisfacen $\partial P/\partial y = \partial Q/\partial x$.  
 Muestra directamente usando el teorema de Green que  
+
 $$
-\oint_{|z|=r} P\,dx + Q\,dy
+\oint_{|z|=r} P dx + Q dy
 $$  
+
 es independiente del radio $r$, para $a < r < b$.  
 
 ---
@@ -1109,10 +1167,10 @@ es independiente del radio $r$, para $a < r < b$.
 
 Sean $P$ y $Q$ funciones suaves en $D$ que satisfacen $\partial P/\partial y = \partial Q/\partial x$.  
 Sea $\gamma_0$ y $\gamma_1$ dos caminos cerrados en $D$ tales que el segmento de recta de $\gamma_0(t)$ a $\gamma_1(t)$ yace en $D$ para todo parámetro $t$. Entonces  
+
 $$
 \int_{\gamma_0} P\,dx + Q\,dy = \int_{\gamma_1} P\,dx + Q\,dy.
 $$  
-Usa esto para dar otra solución al ejercicio precedente.  
 
 ---
 124.
@@ -1124,9 +1182,11 @@ Sugerencia: Deforma separadamente el módulo y el argumento de los caminos.
 125.
 
 Muestra que cualquier camino cerrado $\gamma(t)$, $0 \leq t \leq 1$, en el anillo $\{a < |z| < b\}$ puede deformarse continuamente al camino circular  
+
 $$
 \sigma(t) = \gamma(0)e^{2\pi i m t}, \quad 0 \leq t \leq 1,
 $$  
+
 para algún entero $m$.  
 Pista: Reduce al caso donde $|\gamma(t)| \equiv |\gamma(0)|$ es constante. Luego, comienza encontrando una subdivisión $0 = t_0 < t_1 < \cdots < t_n = 1$ tal que $\gamma$ tenga una determinación continua del argumento en cada intervalo $t_{j-1} \leq t \leq t_j$.
 
@@ -1134,6 +1194,7 @@ Pista: Reduce al caso donde $|\gamma(t)| \equiv |\gamma(0)|$ es constante. Luego
 126.
 
 Muestra que si $0$ y $\infty$ están en diferentes componentes conexas del complemento $\mathbb{C}^\ast \setminus D$ de $D$ en el plano complejo extendido, entonces existe un camino cerrado $\gamma$ en $D$ tal que  
+
 $$
 \int_\gamma d\theta \neq 0.
 $$  
@@ -1141,6 +1202,7 @@ $$
 Pista. La hipótesis significa que existe $\delta > 0$ y un subconjunto acotado $E$ de $\mathbb{C}\setminus D$ tal que $0 \in E$, y cada punto de $E$ está a una distancia de al menos $5\delta$ de cada punto de $\mathbb{C}\setminus D$ que no pertenece a $E$.  
 
 Coloca una retícula de cuadrados en el plano con lado de longitud $\delta$, y sea $F$ la unión de los cuadrados cerrados de la retícula que tocan $E$ o que lindan con un cuadrado que toca $E$. Muestra que $\partial F$ es una unión finita de caminos cerrados en $D$, y que  
+
 $$
 \int_{\partial F} d\theta = 2\pi.
 $$
@@ -1158,6 +1220,7 @@ Para cada una de las siguientes funciones armónicas $u$, encuentra $du$, encuen
 128.
 
 Muestra que una función compleja $h(z)$ en un dominio en forma de estrella $D$ es armónica si y solo si  
+
 $$
 h(z) = f(z) + g(\overline{z}),
 $$  
@@ -1167,9 +1230,11 @@ donde $f(z)$ y $g(z)$ son analíticas en $D$.
 129.
 
 Sea  
+
 $$
 D = \{a < |z| < b\} \setminus (-b,-a),
 $$  
+
 un anillo cortado a lo largo del eje real negativo.  
 Muestra que cualquier función armónica en $D$ tiene un conjugado armónico en $D$.  
 
@@ -1179,10 +1244,13 @@ Sugerencia. Fija $c$ entre $a$ y $b$, y define $v(z)$ explícitamente como una i
 130.
 
 Sea $u(z)$ armónica en el anillo $\{a < |z| < b\}$. Muestra que existe una constante $C$ tal que  
+
 $$
 u(z) - C \log |z|
 $$  
+
 tiene un conjugado armónico en el anillo. Muestra que $C$ está dado por  
+
 $$
 C = \frac{r}{2\pi} \int_0^{2\pi} \frac{\partial u}{\partial r}(re^{i\theta}) \, d\theta.
 $$
@@ -1193,7 +1261,7 @@ $$
 Una función $f(t)$ en un intervalo $I = (a,b)$ tiene la propiedad del valor medio si  
 
 $$
-f\!\left(\frac{s+t}{2}\right) \;=\; \frac{f(s) + f(t)}{2}, 
+f\left(\frac{s+t}{2}\right) =\; \frac{f(s) + f(t)}{2}, 
 \quad s,t \in I.
 $$  
 
@@ -1208,8 +1276,8 @@ Formula la propiedad del valor medio para una función en un dominio en $\mathbb
 Pista. Para $A \in \mathbb{R}^3$ y $r > 0$, sea $B_r$ la bola de radio $r$ centrada en $A$, con elemento de volumen $d\tau$, y sea $\partial B_r$ su esfera frontera, con elemento de área $d\sigma$ y vector normal unitario exterior $\mathbf{n}$. Aplica el teorema de divergencia de Gauss  
 
 $$
-\iint_{\partial B_r} \mathbf{F}\cdot \mathbf{n} \, d\sigma 
-\;=\; \iiint_{B_r} \nabla \cdot \mathbf{F} \, d\tau
+\iint_{\partial B_r} \mathbf{F}\cdot \mathbf{n}  d\sigma 
+\;=\; \iiint_{B_r} \nabla \cdot \mathbf{F}  d\tau
 $$  
 
 con $\mathbf{F} = \nabla u$.
@@ -1253,7 +1321,6 @@ $$
 
 cuando $z$ se aproxima a cualquier punto del eje imaginario. Muestra que $|f(z)| \leq M$ para todo $z$ en el semiplano derecho.  
 
-Nota. Este es un refinamiento técnico del ejercicio precedente para analistas que pueden manejar un $\limsup$ (véase la Sección VI.7).  
 
 ---
 139.
@@ -1266,7 +1333,6 @@ Pista. En el caso en que hay solo una excepción, considera la función $(1-z) f
 140.
 
 Sea $f(z)$ una función acotada y analítica en una franja horizontal en el plano complejo. Supón que $f(z)$ se extiende continuamente a la frontera de la franja y satisface $|f(z)| \leq M$ allí. Muestra que $|f(z)| \leq M$ para todo $z$ en la franja.  
-Pista. Encuentra un mapeo conforme de la franja al disco y aplica el ejercicio 7.  
 
 
 ---
@@ -1295,18 +1361,18 @@ Sea $\gamma$ la frontera del triángulo $\{0 < y < 1 - x, \; 0 < x < 1\}$, con l
 
 Sea $\gamma$ el círculo unitario $\{|z|=1\}$, con la orientación usual en sentido antihorario. Evalúa las siguientes integrales, para $m = 0, \pm 1, \pm 2, \dots$:  
 
-(a) $\displaystyle \int_\gamma z^m \, dz$  
-(b) $\displaystyle \int_\gamma z^m \, |dz|$  
-(c) $\displaystyle \int_\gamma \overline{z}^m \, dz$  
+(a) $\displaystyle \int_\gamma z^m dz$  
+(b) $\displaystyle \int_\gamma z^m  |dz|$  
+(c) $\displaystyle \int_\gamma \overline{z}^m  dz$  
 
 ---
 144.
 
 Sea $\gamma$ el círculo $\{|z|=R\}$, con la orientación usual en sentido antihorario. Evalúa las siguientes integrales, para $m = 0, \pm 1, \pm 2, \dots$:  
 
-(a) $\displaystyle \int_\gamma z^m \, dz$  
-(b) $\displaystyle \int_\gamma |z^m| \, |dz|$  
-(c) $\displaystyle \int_\gamma \overline{z}^m \, dz$  
+(a) $\displaystyle \int_\gamma z^m  dz$  
+(b) $\displaystyle \int_\gamma |z^m|  |dz|$  
+(c) $\displaystyle \int_\gamma \overline{z}^m dz$  
 
 ---
 145.
@@ -1314,7 +1380,7 @@ Sea $\gamma$ el círculo $\{|z|=R\}$, con la orientación usual en sentido antih
 Muestra que si $D$ es un dominio acotado con frontera suave, entonces  
 
 $$
-\int_{\partial D} \overline{z} \, dz = 2i \, \text{Area}(D).
+\int_{\partial D} \overline{z} \, dz = 2i  \text{Area}(D).
 $$  
 
 ---
@@ -1323,7 +1389,7 @@ $$
 Muestra que  
 
 $$
-\left| \int_{|z-1|=1} \frac{e^z}{z+1} \, dz \right| \leq 2\pi e^2.
+\left| \int_{|z-1|=1} \frac{e^z}{z+1}  dz \right| \leq 2\pi e^2.
 $$  
 
 ---
@@ -1332,7 +1398,7 @@ $$
 Muestra que  
 
 $$
-\left| \int_{|z|=R} \frac{\log z}{z^2} \, dz \right| \leq 2\sqrt{2\pi} \, \frac{\log R}{R}, 
+\left| \int_{|z|=R} \frac{\log z}{z^2}  dz \right| \leq 2\sqrt{2\pi} \frac{\log R}{R}, 
 \qquad R > e^\pi.
 $$  
 
@@ -1342,7 +1408,7 @@ $$
 Muestra que existe la siguiente desigualdad estricta:  
 
 $$
-\left| \int_{|z|=R} \frac{z^n}{z^m - 1} \, dz \right| 
+\left| \int_{|z|=R} \frac{z^n}{z^m - 1}  dz \right| 
 < \frac{2\pi R^{n+1}}{R^m - 1}, 
 \qquad R > 1, \; m \geq 1, \; n \geq 0.
 $$  
@@ -1396,7 +1462,7 @@ Muestra que si $m \neq -1$, entonces $z^m$ tiene una primitiva en $\mathbb{C}\se
 
 Sea $D = \mathbb{C}\setminus(-\infty,1]$, y considera la rama de $\sqrt{z^2-1}$ en $D$ que es positiva en el intervalo $(1,\infty)$.  
 (a) Muestra que $z + \sqrt{z^2-1}$ omite el eje real negativo, es decir, que la imagen de la función en $D$ no incluye ningún valor en el intervalo $(-\infty,0)$ en el eje real.  
-(b) Muestra que $\operatorname{Log}(z+\sqrt{z^2-1})$ es una primitiva de $1/\sqrt{z^2-1}$ en $D$.  
+(b) Muestra que $\text{Log}(z+\sqrt{z^2-1})$ es una primitiva de $1/\sqrt{z^2-1}$ en $D$.  
 (c) Evalúa  
 
 $$
@@ -1512,6 +1578,7 @@ Muestre que si $V(z)$ es el campo vectorial de velocidades para un flujo de flui
 Evalúe las siguientes integrales, usando la fórmula integral de Cauchy:
 
 (a)  
+
 $$
 \oint_{|z|=2} \frac{z^n}{z^2-1}\,dz, \quad n \geq 0
 $$  
@@ -1522,6 +1589,7 @@ $$
 $$  
 
 (c)  
+
 $$
 \oint_{|z|=1} \frac{\sin z}{z^2}\,dz
 $$  
@@ -1532,16 +1600,19 @@ $$
 $$  
 
 (e)  
+
 $$
 \oint_{|z|=1} \frac{dz}{e^z - 4}
 $$  
 
 (f)  
+
 $$
 \oint_{|z|=2} \frac{\log z}{z^2}\,dz
 $$  
 
 (g)  
+
 $$
 \oint_{|z-1|=1/2} \frac{dz}{(z^2-1)(z-1)^2}
 $$  
@@ -1632,7 +1703,7 @@ Sea $D$ un dominio acotado con frontera a trozos suave, y suponga que $f(z)$ es 
 Muestre que  
 
 $$
-\sup_{z \in D} |f(z)| \geq \frac{2 \operatorname{Area}(D)}{\operatorname{length}(\partial D)}
+\sup_{z \in D} |f(z)| \geq \frac{2 \text{Area}(D)}{\text{length}(\partial D)}
 $$  
 
 para funciones $f(z)$ no constantes.  
@@ -1827,6 +1898,7 @@ Pista. Encuéntrela integrando su derivada (una serie geométrica) término a t�
 
 Expanda $\text{Log}(1+iz)$ y $\text{Log}(1-iz)$ en series de potencias alrededor de $z=0$.  
 Comparando estas expansiones, establezca la identidad
+
 $$
 \tan^{-1} z=\frac{1}{2i}\,\text{Log}\!\left(\frac{1+iz}{\,1-iz\,}\right).
 $$
@@ -1845,11 +1917,13 @@ Demuestre que $\cos(z+w)=\cos z\,\cos w-\sin z\,\sin w,$ suponiendo la identidad
 191.
 
 Demuestre que
+
 $$
 \int_{-\infty}^{\infty} e^{-z t^{2}+2wt}\,dt
 =\sqrt{\frac{\pi}{z}}\,e^{\,w^{2}/z},
 \qquad z,w\in\mathbb{C},\ \Re z>0,
 $$
+
 donde tomamos la rama principal de la raíz cuadrada. 
 Pista. Muestre que la integral es analítica en $z$ y $w$, y evalúela para $z=x>0$ y $w$ real haciendo un cambio de variable y usando el valor conocido $\sqrt{\pi}$ cuando $z=1$ y $w=0$.
 
