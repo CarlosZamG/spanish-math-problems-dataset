@@ -20,3 +20,13 @@ Tiene un total de 766 problemas distribuidos en las siguientes categorías:
 
 > [!WARNING]  
 > El conjunto de datos fue generado con ayuda de Inteligencia Artificial, por lo que puede contener errores. El dueño del repositorio no se hace responsable de la calidad de los datos ni los posibles errores que contenga.
+
+#### TDA
+
+https://nva.sikt.no/registration/0198ec081e40-77a28daf-1bdf-4c93-8cae-1a7c9cd276b7
+
+https://arxiv.org/html/2510.17548v1
+
+https://arxiv.org/abs/2003.13138
+
+https://arxiv.org/pdf/1705.10900
