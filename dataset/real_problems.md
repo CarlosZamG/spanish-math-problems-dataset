@@ -1205,16 +1205,6 @@ $$\forall x\in(0,1):\ f(x)=\sen\frac{1}{x}.$$
 Demostrar que $f$ es continua, pero no uniformemente continua en $(0,1)$ y que su rango es precompacto.  
 
 ---
-168.
-
-Sea $f:E\to F$ biyectiva y continua en el conjunto compacto $E$. Demostrar que los espacios $(E,d)$ y $(F,d')$ son uniformemente homeomórficos bajo $f$.
-
----
-169.
-
-Demostrar que todo espacio métrico es uniformemente homeomórfico con un espacio acotado.  
-
----
 170.
 
 Demostrar que el espacio producto $E_1\times E_2$, con cualquiera de las métricas $d$, $d'$, $d''$, es completo si y sólo si son completos $(E_1,d_1)$ y $(E_2,d_2)$.
@@ -1314,3 +1304,14 @@ es continua en $H\times H$.
 Sean $f,g:A\subseteq E\to H$, $\varphi,\psi:A\subseteq E\to\mathbb{R}$ todas continuas en $A$ ($E$ es métrico y $H$ normado). Demostrar que la función $h:A\subseteq E\to H$, tal que
 $$\forall x\in A:\ h(x)=\varphi(x)f(x)+\psi(x)g(x),$$
 es continua en $A$.
+
+---
+187.
+
+Sea $f:E\to F$ biyectiva y continua en el conjunto compacto $E$. Demostrar que los espacios $(E,d)$ y $(F,d')$ son uniformemente homeomórficos bajo $f$.
+
+---
+188.
+
+Demostrar que todo espacio métrico es uniformemente homeomórfico con un espacio acotado.  
+
