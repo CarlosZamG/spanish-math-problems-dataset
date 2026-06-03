@@ -296,10 +296,9 @@ def remove_first_numbers(old_list):
     return new_list
 
 
-
-
-if __name__ == "__main__":
-
+def load_preprocessed_dataset(display = False):
+    
+    # Dataset path
     BASE_DIR = Path(__file__).resolve().parent
     DATAPATH = BASE_DIR.parent / "dataset"
 
@@ -316,12 +315,13 @@ if __name__ == "__main__":
     with open(DATAPATH / "complex_problems.md", encoding='utf-8') as f_complex:
         complex_list = f_complex.read().split("---")
 
-    # Show dataset info 
-    print("Problemas de Álgebra Abstracta:", len(abstract_list))
-    print("Problemas de Probabilidad:", len(proba_list))
-    print("Problemas de Análisis Real:", len(real_list))
-    print("Problemas de Análisis Complejo:", len(complex_list))
-    print("Total:", len(abstract_list) + len(proba_list) + len(real_list) + len(complex_list))
+    if display:
+        # Show dataset info 
+        print("Problemas de Álgebra Abstracta:", len(abstract_list))
+        print("Problemas de Probabilidad:", len(proba_list))
+        print("Problemas de Análisis Real:", len(real_list))
+        print("Problemas de Análisis Complejo:", len(complex_list))
+        print("Total:", len(abstract_list) + len(proba_list) + len(real_list) + len(complex_list))
 
     # Remove numeration
     new_abstract = remove_first_numbers(abstract_list)
@@ -334,6 +334,13 @@ if __name__ == "__main__":
     new_proba = prepocess(new_proba, STOPWORDS, LEMATIZATION)
     new_real = prepocess(new_real, STOPWORDS, LEMATIZATION)
     new_complex = prepocess(new_complex, STOPWORDS, LEMATIZATION)
+
+    return new_abstract, new_proba, new_real, new_complex
+
+
+if __name__ == "__main__":
+
+    new_abstract, new_proba, new_real, new_complex = load_preprocessed_dataset(display = True)
 
     # Generate Wordcloud image
     all_problems = new_abstract + new_proba + new_real + new_complex
